@@ -25,14 +25,15 @@
 				<div class="message message-<?= $message->getType(); ?>">
 					<div class="message-icon icon-<?= $iconMapping[$message->getType()]; ?>"></div>
 					<div class="message-body">
+						<?php /* text, escaped: a message often carries what came from outside (an exception, a file, a form); a description meant as markup is set raw (Message::setIsRaw()) and printed as it is */ ?>
 						<?php if($title = $message->getTitle()): ?>
-							<h3><?= $title; ?></h3>
+							<h3><?= $this->escape($title); ?></h3>
 						<?php endif; ?>
 						<?php if($description = $message->getDescription()): ?>
 							<?php if($message->isRaw()): ?>
 								<?= $description; ?>
 							<?php else: ?>
-								<p><?= nl2br($description); ?></p>
+								<p><?= nl2br((string)$this->escape($description)); ?></p>
 							<?php endif; ?>
 						<?php endif; ?>
 					</div>
