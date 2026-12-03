@@ -36,7 +36,7 @@ Works alongside:
 
 ## Requirements
 
-* PHP 8.3 - 8.5
+* PHP 8.3 - 8.6
 * ovos/php-library
 
 ## Table of Contents
@@ -75,7 +75,7 @@ Works alongside:
     { "type": "git", "url": "https://github.com/ovos/php-module-system.git" }
   ],
   "require": {
-    "ovos/php-module-system": "dev-release/8.5"
+    "ovos/php-module-system": "dev-release/8.6"
   }
 }
 ```
