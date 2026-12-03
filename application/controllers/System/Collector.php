@@ -49,7 +49,7 @@ class Collector extends Controller\Cli
 		{
 			foreach($this->collectors as $collector)
 			{
-				$controllerClassNs = Controller::NAMESPACE . $collector->controller;
+				$controllerClassNs = Controller::NAMESPACE_PREFIX . $collector->controller;
 				if(class_exists($controllerClassNs) === false)
 				{
 					$this->log('<red>Controller "%s" not found.',
